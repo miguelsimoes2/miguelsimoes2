@@ -1,16 +1,32 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Miguel Simões
 
-<!--
-**miguelsimoes2/miguelsimoes2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor apaixonado por **bots, automações e IA**  
+🚀 Criador de projetos como **Nebuloso Applications, InfinityCloud e muito amsi aplicações principalmente para sites e automações**  
+🎮 Também atuo no mundo do **FiveM e Roblox**, criando servidores e scripts personalizados  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologias & Ferramentas
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
+![Discord.js](https://img.shields.io/badge/-Discord.js-5865F2?style=flat&logo=discord&logoColor=white)
+
+---
+
+## 📊 Estatísticas do GitHub
+
+![Miguel GitHub stats](https://github-readme-stats.vercel.app/api?username=SEUUSUARIO&show_icons=true&theme=radical)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEUUSUARIO&layout=compact&theme=radical)
+
+---
+
+## 🌍 Onde me encontrar
+
+[![Discord](https://img.shields.io/badge/Discord-7289DA?style=flat&logo=discord&logoColor=white)](https://discord.gg/Hqb4vWJJb2)  
+**Whatsapp: +55 13 98125-3652**
+
+---
+
+✨ "Transformando ideias em códigos e projetos em realidade."
