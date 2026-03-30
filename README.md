@@ -1,7 +1,7 @@
 # 👋 Olá, eu sou o Miguel Simões
 
 💻 Desenvolvedor apaixonado por **bots, automações e IA**  
-🚀 Criador de projetos como **Nebuloso Applications, InfinityCloud e muito amsi aplicações principalmente para sites e automações**  
+🚀 Criador de projetos como **Nebuloso Applications, InfinityCloud e muito mais aplicações principalmente para sites e automações**  
 🎮 Também atuo no mundo do **FiveM e Roblox**, criando servidores e scripts personalizados  
 
 ---
